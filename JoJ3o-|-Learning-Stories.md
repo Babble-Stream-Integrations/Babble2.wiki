@@ -1,11 +1,4 @@
 ## PlannerBot#02 - Learning Story
-This page documents all my learning goals and sources for the specific User Story shown in the title.
-It also shows the implementation of my learnings in the code of my current project, by clicking the "[x]" behind a topic, when available.
-The implementation link leads to a specific commit and highlights the most relevant top-level code on the basis of the learning source.
-
-
-Tip: Use Ctrl + Shift + Left-Click to open a link in a new tab (⌘-click for Mac)
-
 **What knowledge is missing?**  
 - Send message in a specific channel without the use of a command
 - Use markdown syntax is automatic messages
@@ -66,20 +59,8 @@ Tip: Use Ctrl + Shift + Left-Click to open a link in a new tab (⌘-click for Ma
 
 **How did I apply my new knowledge?**  
 Immediately into the project: [github link of pullrequest](https://github.com/JoJ3o/PlannerBot/pull/1)
-
-**How did I transfer my new knowledge to my peers?**  
-Practical showcase to the dev team and by sharing this document containing all my helpful learning sources I used + a link to the top-level implementation in our code for most of the used sources.
-
-&copy;JoJ3o
 
 ## PlannerBot#02 - Learning Story
-This page documents all my learning goals and sources for the specific User Story shown in the title.
-It also shows the implementation of my learnings in the code of my current project, by clicking the "[x]" behind a topic, when available.
-The implementation link leads to a specific commit and highlights the most relevant top-level code on the basis of the learning source.
-
-
-Tip: Use Ctrl + Shift + Left-Click to open a link in a new tab (⌘-click for Mac)
-
 **What knowledge is missing?**  
 - Send message in a specific channel without the use of a command
 - Use markdown syntax is automatic messages
@@ -140,20 +121,8 @@ Tip: Use Ctrl + Shift + Left-Click to open a link in a new tab (⌘-click for Ma
 
 **How did I apply my new knowledge?**  
 Immediately into the project: [github link of pullrequest](https://github.com/JoJ3o/PlannerBot/pull/1)
-
-**How did I transfer my new knowledge to my peers?**  
-Practical showcase to the dev team and by sharing this document containing all my helpful learning sources I used + a link to the top-level implementation in our code for most of the used sources.
-
-&copy;JoJ3o
 
 ## PlannerBot#02 - Learning Story
-This page documents all my learning goals and sources for the specific User Story shown in the title.
-It also shows the implementation of my learnings in the code of my current project, by clicking the "[x]" behind a topic, when available.
-The implementation link leads to a specific commit and highlights the most relevant top-level code on the basis of the learning source.
-
-
-Tip: Use Ctrl + Shift + Left-Click to open a link in a new tab (⌘-click for Mac)
-
 **What knowledge is missing?**  
 - Send message in a specific channel without the use of a command
 - Use markdown syntax is automatic messages
@@ -214,8 +183,3 @@ Tip: Use Ctrl + Shift + Left-Click to open a link in a new tab (⌘-click for Ma
 
 **How did I apply my new knowledge?**  
 Immediately into the project: [github link of pullrequest](https://github.com/JoJ3o/PlannerBot/pull/1)
-
-**How did I transfer my new knowledge to my peers?**  
-Practical showcase to the dev team and by sharing this document containing all my helpful learning sources I used + a link to the top-level implementation in our code for most of the used sources.
-
-&copy;JoJ3o
