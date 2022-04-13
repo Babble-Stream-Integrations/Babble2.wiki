@@ -57,14 +57,12 @@
 > Custom emoji in message [[x]](https://github.com/JoJ3o/PlannerBot/commit/8b3fec9b0968e3a7cd39758e88ada2453c0dfa1d#diff-a2a171449d862fe29692ce031981047d7ab755ae7f84c707aef80701b3ea0c80R34)  
 > &emsp;https://github.com/Rapptz/discord.py/issues/390#issuecomment-259807906
 
-**Pullrequest**  
-[github link of pullrequest](https://github.com/JoJ3o/PlannerBot/pull/1)
+[**Pull request**](https://github.com/JoJ3o/PlannerBot/pull/1)
 
 &copy;JoJ3o
 
 ---
 # PlannerBot#02 - Learning Story
----
 **What knowledge is missing?**  
 - Send message in a specific channel without the use of a command
 - Use markdown syntax is automatic messages
