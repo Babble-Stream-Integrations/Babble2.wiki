@@ -1,4 +1,4 @@
-## PlannerBot#02 - Learning Story
+# PlannerBot#01 - Learning Story
 **What knowledge is missing?**  
 - Send message in a specific channel without the use of a command
 - Use markdown syntax is automatic messages
@@ -60,7 +60,11 @@
 **How did I apply my new knowledge?**  
 Immediately into the project: [github link of pullrequest](https://github.com/JoJ3o/PlannerBot/pull/1)
 
-## PlannerBot#02 - Learning Story
+&copy;JoJ3o
+
+---
+
+# PlannerBot#02 - Learning Story
 **What knowledge is missing?**  
 - Send message in a specific channel without the use of a command
 - Use markdown syntax is automatic messages
@@ -122,7 +126,10 @@ Immediately into the project: [github link of pullrequest](https://github.com/Jo
 **How did I apply my new knowledge?**  
 Immediately into the project: [github link of pullrequest](https://github.com/JoJ3o/PlannerBot/pull/1)
 
-## PlannerBot#02 - Learning Story
+&copy;JoJ3o
+
+
+# PlannerBot#03 - Learning Story
 **What knowledge is missing?**  
 - Send message in a specific channel without the use of a command
 - Use markdown syntax is automatic messages
@@ -183,3 +190,5 @@ Immediately into the project: [github link of pullrequest](https://github.com/Jo
 
 **How did I apply my new knowledge?**  
 Immediately into the project: [github link of pullrequest](https://github.com/JoJ3o/PlannerBot/pull/1)
+
+&copy;JoJ3o
