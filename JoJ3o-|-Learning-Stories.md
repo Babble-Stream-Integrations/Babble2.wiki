@@ -1,11 +1,11 @@
 # PlannerBot#01 - Learning Story
-**What knowledge is missing?**  
+**Learning Goals**  
 - Send message in a specific channel without the use of a command
 - Use markdown syntax is automatic messages
 - Execute something every day at a specific time
 - Start and keep track of timers
 
-**What have I learned?**
+**Learning Sources**
 > Set up project [[x]](https://github.com/JoJ3o/PlannerBot/commit/5f62b2bf10f751f2338af04dd2716cbd767f200b#diff-a2a171449d862fe29692ce031981047d7ab755ae7f84c707aef80701b3ea0c80R1-R14)  
 > &emsp;https://discordjs.guide/preparations/#installing-node-js  
 > &emsp;https://discordjs.guide/creating-your-bot/
@@ -57,14 +57,14 @@
 > Custom emoji in message [[x]](https://github.com/JoJ3o/PlannerBot/commit/8b3fec9b0968e3a7cd39758e88ada2453c0dfa1d#diff-a2a171449d862fe29692ce031981047d7ab755ae7f84c707aef80701b3ea0c80R34)  
 > &emsp;https://github.com/Rapptz/discord.py/issues/390#issuecomment-259807906
 
-**How did I apply my new knowledge?**  
-Immediately into the project: [github link of pullrequest](https://github.com/JoJ3o/PlannerBot/pull/1)
+**Pullrequest**  
+[github link of pullrequest](https://github.com/JoJ3o/PlannerBot/pull/1)
 
 &copy;JoJ3o
 
 ---
-
 # PlannerBot#02 - Learning Story
+---
 **What knowledge is missing?**  
 - Send message in a specific channel without the use of a command
 - Use markdown syntax is automatic messages
