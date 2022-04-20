@@ -8,7 +8,7 @@ Welkom, hier in ons Babble project willen wij als Front-end voldoen aan kwalitei
 3. [Folder Structure](#Folder-structure)
 
 ### Basic rules
-**Always** use `.tsx` 
+**Always** use `.tsx`  
 **Always** use Functional based components instead of class based
 ### Naming
 ### Folder structure
