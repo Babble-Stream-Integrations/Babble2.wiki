@@ -13,6 +13,7 @@ Welkom, hier in ons Babble project willen wij als Front-end voldoen aan kwalitei
 
 ### Naming
 - **Always** use lowerCamelCase for naming folders  
+- **Always** use PascalCase for naming files
 
 
 ### Folder structure
