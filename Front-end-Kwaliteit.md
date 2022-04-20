@@ -10,6 +10,10 @@ Welkom, hier in ons Babble project willen wij als Front-end voldoen aan kwalitei
 ### Basic rules
 - **Always** use `.tsx`  
 - **Always** use Functional based components instead of class based
+
 ### Naming
+- **Always** use lowerCamelCase for naming folders  
+
+
 ### Folder structure
 ### 
