@@ -1,11 +1,14 @@
 # Front-end Kwaliteit
 
-Welkom, hier in ons Babble project willen wij als Front-end voldoen aan kwaliteiten. Om dit voor alle developers centraal te hebben, maken wij dit bestand. In dit bestand vind je dus onze kwaliteiten als Front-end.
+Welcome, here in our Babble project we want to meet qualities as Front-end. To make this central for all developers, we create this file. In this file you will find our qualities as Front-end.
 
 ## Table of Content
 1. [Basic Rules](#Basic-rules)
 2. [Naming](#Naming)
 3. [Folder Structure](#Folder-structure)
+4. [Version Control](#Version-Control)
+5. [Clean Code](#Clean-Code)
+6. [Styles](#Styles)
 
 ### Basic rules
 - **Always** use `.tsx`  
@@ -13,8 +16,19 @@ Welkom, hier in ons Babble project willen wij als Front-end voldoen aan kwalitei
 
 ### Naming
 - **Always** use `lowerCamelCase` for naming folders  
-- **Always** use `PascalCase` for naming files
-
+- **Always** use `PascalCase` for naming files and React components
+- All folders, files, variables and classnames are in English
 
 ### Folder structure
-### 
+
+### Version Control
+- Userstories have their own branch
+- Pull requests are reviewed by at least 1 team member
+
+### Clean Code
+- Short clear comments above functions, no superfluous comments
+- No repeating code, components can be reused
+- No unnecessary dependencies are installed. 
+
+### Styles
+- We adhere to the [Airbnb React/JSX style guide](https://airbnb.io/javascript/react/)
