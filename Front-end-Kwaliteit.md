@@ -26,7 +26,6 @@ Welcome, here in our Babble project we want to meet qualities as Front-end. To m
 - Pull requests are reviewed by at least 1 team member
 
 ### Clean Code
-- Short clear comments above functions, no superfluous comments
 - No repeating code, components can be reused
 - No unnecessary dependencies are installed. 
 
