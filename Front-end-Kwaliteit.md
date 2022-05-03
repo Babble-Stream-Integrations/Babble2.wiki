@@ -31,3 +31,6 @@ Welcome, here in our Babble project we want to meet qualities as Front-end. To m
 
 ### Styles
 - We adhere to the [Airbnb React/JSX style guide](https://airbnb.io/javascript/react/)
+
+### Bronnen
+- https://www.makeuseof.com/must-follow-react-practices/
