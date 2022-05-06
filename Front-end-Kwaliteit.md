@@ -13,6 +13,8 @@ Welcome, here in our Babble project we want to meet qualities as Front-end. To m
 ### Basic rules
 - **Always** use `.tsx`  
 - **Always** use `functional` based components instead of `class` based
+- Code meets acceptance criteria
+
 
 ### Naming
 - **Always** use `lowerCamelCase` for naming folders  
