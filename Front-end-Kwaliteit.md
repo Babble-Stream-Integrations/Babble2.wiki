@@ -25,7 +25,7 @@ Welcome, here in our Babble project we want to meet qualities as Front-end. To m
 #### CSS naming convention
 - Use camelCase
 - Similar structure to BEM but with an added part.
-&ensp If 
+&ensp; If 
 - [component]-
 
 ### Folder structure
