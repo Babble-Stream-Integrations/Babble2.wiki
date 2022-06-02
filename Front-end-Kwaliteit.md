@@ -26,7 +26,7 @@ Welcome, here in our Babble project we want to meet qualities as Front-end. To m
 - Use camelCase
 - Similar structure to BEM but with an added part.  
 > &ensp; If the class is not an universal class (Like button styling, it can be used in multiple components)  
-> &ensp; Follow the following Structure
+> &ensp; Follow the following Structure  
 &ensp;  `[component]-[block]__[element]--[modifier]`
 
 ### Folder structure
