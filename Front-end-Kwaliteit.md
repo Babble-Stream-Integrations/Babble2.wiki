@@ -21,7 +21,8 @@ Welcome, here in our Babble project we want to meet qualities as Front-end. To m
 - **Always** use `PascalCase` for naming files and React components
 - All folders, files, variables and classnames are in English
 - Make sure folders don't have names that are almost the same.
-#CSS naming
+
+##CSS naming convention
 
 ### Folder structure
 
