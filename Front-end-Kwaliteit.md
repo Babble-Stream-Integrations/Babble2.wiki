@@ -23,6 +23,10 @@ Welcome, here in our Babble project we want to meet qualities as Front-end. To m
 - Make sure folders don't have names that are almost the same.
 
 #### CSS naming convention
+- Use camelCase
+- Similar structure to BEM but with an added part.
+> If 
+- [component]-
 
 ### Folder structure
 
