@@ -11,7 +11,7 @@ Welcome, here in our Babble project we want to meet qualities as Front-end. To m
 6. [Styles](#Styles)
 
 ### Basic rules
-- **Always** use `.tsx`  
+- **Always** use `.tsx` when using a react file, for functions use `.ts`  
 - **Always** use `functional` based components instead of `class` based
 - Code meets acceptance criteria
 
