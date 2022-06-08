@@ -12,11 +12,22 @@ Welcome, here in our Babble project we want to meet qualities as Front-end. To m
 
 ### Basic rules
 - **Always** use `.tsx` when using a react file, for functions use `.ts`  
-- **Always** use `functional` based components instead of `class` based
+- **Always** use `functional` based components instead of `class` based 
 - Code meets acceptance criteria
+- Unrelated code is in a separated component 
+
+### JSX
+- **Always** use `"` for JSX attributes
+- Wrap multi-line JSX in parentheses 
+- Remove as much JavaScript from your JSX as possible 
+
+### Tags
+- **Always** use self-close tags that have no children
+- If your component had multi-line properties, close its tag on a new line
 
 
 ### Naming
+- File- and component name need to be identical
 - **Always** use `lowerCamelCase` for naming folders  
 - **Always** use `PascalCase` for naming files and React components
 - All folders, files, variables and classnames are in English
@@ -31,6 +42,10 @@ Welcome, here in our Babble project we want to meet qualities as Front-end. To m
 &ensp;  `[component]-[block]__[element]--[modifier]`
 
 ### Folder structure
+- Front-end code is in a `src/`directory 
+- Within `src/` all React components are inside a `components/` directory 
+- Additional files such as stylesheets, tests or static assets are grouped together in subdirections 
+
 
 ### Version Control
 - Userstories have their own branch
@@ -41,4 +56,14 @@ Welcome, here in our Babble project we want to meet qualities as Front-end. To m
 - No unnecessary dependencies are installed. 
 
 ### Styles
+- Avoid inline styles unless necessary
 - We adhere to the [Airbnb React/JSX style guide](https://airbnb.io/javascript/react/)
+
+### Consistent HTML properties 
+- `key` should be first if required > Values > Event Handlers
+
+### Bronnen
+1. (https://github.com/pillarstudio/standards/blob/master/reactjs-guidelines.md)
+2. (https://engineering.hmn.md/standards/style/react/)
+3. (https://www.freecodecamp.org/news/how-to-write-cleaner-react-code/)
+
