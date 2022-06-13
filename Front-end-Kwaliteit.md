@@ -35,11 +35,7 @@ Welcome, here in our Babble project we want to meet qualities as Front-end. To m
 
 #### CSS naming convention
 - Use camelCase
-- Similar structure to BEM but with an added part.  
-&ensp; **If the class is not an universal class (Like button styling, it can be used in multiple components)**  
-&ensp; **Follow the following Structure**  
-
-&ensp;  `[component]-[block]__[element]--[modifier]`
+- Similar structure to BEM but using camelCase. 
 
 ### Folder structure
 - Front-end code is in a `src/`directory 
