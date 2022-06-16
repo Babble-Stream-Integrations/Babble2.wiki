@@ -11,10 +11,9 @@ Welcome, here in our Babble project we want to meet qualities as Front-end. To m
 6. [Styles](#Styles)
 
 ### Basic rules
-- **Always** use `.tsx` when using a react file, for functions use `.ts`  
+- Use `.tsx` when using a react file, for functions use `.ts`  
 - **Always** use `functional` based components instead of `class` based 
 - Code meets acceptance criteria
-- Unrelated code is in a separated component 
 
 ### JSX
 - **Always** use `"` for JSX attributes
@@ -22,7 +21,7 @@ Welcome, here in our Babble project we want to meet qualities as Front-end. To m
 - Remove as much JavaScript from your JSX as possible 
 
 ### Tags
-- **Always** use self-close tags that have no children
+- Use self-close tags that have no children
 - If your component had multi-line properties, close its tag on a new line
 
 
