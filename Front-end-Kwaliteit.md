@@ -52,7 +52,6 @@ Welcome, here in our Babble project we want to meet qualities as Front-end. To m
 
 ### Styles
 - Avoid inline styles unless necessary
-- We adhere to the [Airbnb React/JSX style guide](https://airbnb.io/javascript/react/)
 
 ### Consistent HTML properties 
 - `key` should be first if required > Values > Event Handlers
@@ -61,4 +60,5 @@ Welcome, here in our Babble project we want to meet qualities as Front-end. To m
 1. (https://github.com/pillarstudio/standards/blob/master/reactjs-guidelines.md)
 2. (https://engineering.hmn.md/standards/style/react/)
 3. (https://www.freecodecamp.org/news/how-to-write-cleaner-react-code/)
+4. (https://airbnb.io/javascript/react/)
 
